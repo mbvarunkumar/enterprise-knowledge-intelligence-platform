@@ -1,0 +1,36 @@
+TECHNOVA ENGINEERING — CODE REVIEW CHECKLIST
+Document ID: ENG-004 | Owner: Engineering
+
+A code review is a quality and knowledge-sharing activity. Reviewers should focus on correctness, maintainability, security and operational impact.
+
+CORRECTNESS
+- Does the implementation satisfy the linked acceptance criteria?
+- Are boundary conditions and failure paths handled?
+- Are errors returned consistently?
+- Are concurrent updates or retry behavior relevant?
+
+TESTING
+- Are meaningful unit tests included?
+- Are integration tests needed for external dependencies?
+- Do tests cover invalid input and permission failures?
+- Are tests deterministic and independent of production data?
+
+SECURITY
+- Is authorization checked on the server?
+- Are secrets excluded from source code and logs?
+- Is untrusted input validated?
+- Could the change expose personal or confidential data?
+
+MAINTAINABILITY
+- Are names and abstractions understandable?
+- Is duplicated logic avoidable?
+- Are comments explaining intent rather than repeating code?
+- Is documentation updated where behavior changes?
+
+RELEASE READINESS
+- Do required CI checks pass?
+- Is a migration or rollback plan needed?
+- Are metrics, logs or alerts required?
+
+POLICY
+Every pull request requires at least two qualified approvals. The author must not approve their own pull request. Reviewers should explain requested changes respectfully and distinguish blocking issues from suggestions.

@@ -1,0 +1,26 @@
+TECHNOVA FINANCE — BUDGET MANAGEMENT GUIDE
+Document ID: FIN-004 | Owner: FP&A
+
+PURPOSE
+This guide explains how departments prepare, monitor and revise operating budgets.
+
+ANNUAL PLANNING
+Department leaders submit an annual plan with headcount assumptions, vendor costs, software subscriptions, travel, training and other operating expenses. Each cost must have an owner, business rationale and expected timing.
+
+BUDGET OWNERSHIP
+A cost-centre owner is accountable for monitoring spend against the approved budget. Budget owners should review actuals, open purchase orders and forecast commitments every month.
+
+VARIANCE ANALYSIS
+A variance is the difference between actual spend and the budget or forecast. A favorable expense variance means actual spend is below plan; an unfavorable expense variance means actual spend is above plan. Teams should explain material variances rather than relying only on percentage changes.
+
+FORECAST UPDATES
+The rolling forecast is updated quarterly, or more frequently when business conditions materially change. Forecasts should include known commitments and realistic delivery assumptions.
+
+BUDGET TRANSFERS
+A transfer between cost centres requires approval from both affected budget owners and Finance. A transfer does not increase the total company budget unless separately approved.
+
+SPEND CONTROL
+Employees must not commit the company to a purchase before the required budget and procurement approvals. Splitting purchases to avoid approval thresholds is prohibited.
+
+REPORTING
+FP&A publishes a monthly budget-versus-actual report. Questions about cost-centre mappings or forecast methodology should be directed to the FP&A team.

@@ -1,0 +1,52 @@
+[
+    {
+        "user_id": "employee_001",
+        "question": "What is the minimum line coverage target in the engineering testing strategy?",
+        "reference": "Maintained components should target at least 80 percent line coverage."
+    },
+    {
+        "user_id": "employee_001",
+        "question": "What checks are required for every pull request under the engineering testing strategy?",
+        "reference": "Every pull request runs formatting, static analysis, unit tests and build validation. Failed required checks block merging."
+    },
+    {
+        "user_id": "employee_001",
+        "question": "What types of test data are permitted under the engineering testing strategy?",
+        "reference": "Tests should use synthetic or approved masked data and must not depend on production customer records."
+    },
+    {
+        "user_id": "employee_001",
+        "question": "What constitutes a release-blocking defect?",
+        "reference": "A defect that prevents a core workflow, causes material data loss or exposes a security weakness."
+    },
+    {
+        "user_id": "employee_001",
+        "question": "How should flaky tests be handled under the engineering testing strategy?",
+        "reference": "Flaky tests should be quarantined only with an owner and deadline. Teams should investigate the root cause and avoid repeatedly rerunning tests until they pass."
+    },
+    {
+        "user_id": "employee_003",
+        "question": "What is the backup frequency for Tier 1 systems?",
+        "reference": "Tier 1 systems are backed up daily with transaction-log protection where supported."
+    },
+    {
+        "user_id": "employee_003",
+        "question": "What is the backup frequency for Tier 2 systems?",
+        "reference": "Tier 2 systems are backed up at least weekly."
+    },
+    {
+        "user_id": "employee_003",
+        "question": "What is the default retention period for daily backups?",
+        "reference": "Daily backups are retained for 35 days unless a system-specific retention schedule or legal requirement specifies otherwise."
+    },
+    {
+        "user_id": "employee_003",
+        "question": "What are the default RTO and RPO planning targets for Tier 1 services?",
+        "reference": "The default RTO is 8 hours and the default RPO is 4 hours. These planning targets must be confirmed for each service."
+    },
+    {
+        "user_id": "employee_003",
+        "question": "How frequently should sample restore tests be conducted for Tier 1 systems?",
+        "reference": "IT Operations conducts sample restore tests at least quarterly."
+    }
+]

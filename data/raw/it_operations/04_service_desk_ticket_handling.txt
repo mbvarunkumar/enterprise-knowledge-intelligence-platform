@@ -1,0 +1,26 @@
+TECHNOVA IT OPERATIONS — SERVICE DESK TICKET HANDLING
+Document ID: IT-004 | Owner: IT Service Management
+
+PURPOSE
+This guide defines how the service desk records, prioritizes, assigns and closes support tickets.
+
+TICKET RECORD
+Every ticket should include the requester, affected service or device, a clear description, business impact, time observed, troubleshooting already attempted and relevant error messages. Do not include passwords or authentication tokens in ticket notes.
+
+PRIORITY
+Priority is based on impact and urgency. A widespread outage affecting a critical service is treated as urgent. A single-user issue with a safe workaround is normally lower priority. The service desk records the reason for the selected priority.
+
+ASSIGNMENT
+Tickets are assigned to the team that owns the affected service. If ownership is unclear, the service desk retains coordination and contacts the relevant resolver group rather than leaving the ticket unassigned.
+
+COMMUNICATION
+The requester receives an acknowledgement and updates when the status changes or more information is needed. Updates should explain the next action and any workaround.
+
+ESCALATION
+Escalate a ticket when impact increases, the target response time is at risk, specialist access is required or a security concern is identified. Security incidents follow the incident response runbook.
+
+CLOSURE
+Before closure, record the resolution, relevant change or knowledge article, and confirmation that the service is working. If the requester does not respond, follow the published closure reminder process.
+
+REOPENING
+A requester may ask to reopen a ticket if the same issue persists. The service desk links the new evidence to the original record and reassesses priority.

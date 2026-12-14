@@ -1,0 +1,41 @@
+
+# Backend
+fastapi
+uvicorn[standard]
+
+# RAG framework
+langchain
+langchain-community
+langchain-core
+
+# Document processing
+pypdf
+
+# Embeddings
+sentence-transformers
+
+# Vector database
+chromadb
+
+# Environment variables
+python-dotenv
+
+# Data validation
+pydantic
+
+python-docx
+
+rank-bm25
+
+langchain-groq
+
+PyJWT
+pwdlib[argon2]
+python-multipart
+
+gradio
+requests
+
+ragas
+datasets
+pandas

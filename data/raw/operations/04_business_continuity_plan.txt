@@ -1,0 +1,26 @@
+TECHNOVA BUSINESS OPERATIONS — BUSINESS CONTINUITY PLAN
+Document ID: OPS-004 | Owner: Business Resilience
+
+PURPOSE
+This plan provides a coordinated approach for maintaining or restoring essential business activities during a significant disruption.
+
+ACTIVATION
+The Business Resilience Lead may activate the plan when a disruption prevents a critical team from operating normally, a key facility becomes unavailable or a major supplier interruption threatens service delivery.
+
+PRIORITY ACTIVITIES
+Each department maintains a list of critical activities, minimum staffing, essential systems, key suppliers and manual workarounds. The business impact analysis identifies which activities must be restored first.
+
+COMMUNICATION
+The incident coordinator establishes a communication channel and records decisions. Employees should use approved company channels and avoid sharing confidential operational details publicly. Customer communications are coordinated by the authorized communications owner.
+
+REMOTE WORK
+If an office is unavailable, eligible employees may work remotely using approved devices and secure access methods. Managers confirm staffing and connectivity requirements.
+
+SUPPLIER DISRUPTION
+The vendor owner contacts the supplier for an impact assessment and recovery estimate. If the supplier cannot meet the required service, Procurement and the business owner evaluate an approved alternative.
+
+EXERCISES
+Critical teams participate in a continuity exercise at least annually. Exercise findings are assigned owners and target dates.
+
+RETURN TO NORMAL
+The Business Resilience Lead coordinates the transition back to normal operations, confirms outstanding work is reconciled and arranges a post-event review.
